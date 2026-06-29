@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Sathwik Thammi — DevOps Engineer with 4+ years designing and automating cloud infrastructure, CI/CD pipelines, Infrastructure as Code, containerized applications, and Kubernetes across healthcare and enterprise domains." />
+  <meta name="author" content="Sathwik Thammi" />
+  <meta name="theme-color" content="#2B32B2" />
+  <title>Sathwik Thammi — DevOps Engineer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;600;700&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+
+  <style>
+    :root{
+      --grad-a:#0b1120; --grad-b:#1e293b;
+      --accent:#f97316; --accent-2:#fb923c; --accent-deep:#fdba74;
+      --head:#f1f5f9; --body:#9aa8bf; --line:rgba(148,163,184,.16);
+      --bg:#0b1120; --bg-2:#0f172a;
+      --card:#161f33; --soft:rgba(249,115,22,.12);
+      --display:'Rubik',system-ui,sans-serif; --text:'Nunito Sans',system-ui,sans-serif;
+      --t:.35s cubic-bezier(.4,0,.2,1);
+    }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+    html{scroll-behavior:smooth;scroll-padding-top:20px;}
+    body{font-family:var(--text);color:var(--body);line-height:1.6;background:var(--bg);overflow-x:hidden;-webkit-font-smoothing:antialiased;}
+    a{color:inherit;text-decoration:none;}
+    h1,h2,h3,h4{font-family:var(--display);color:var(--head);line-height:1.2;}
+    ::selection{background:var(--accent);color:#fff;}
+
+    /* HERO */
+    #hero{position:relative;min-height:100vh;width:100%;background:radial-gradient(900px 520px at 72% 22%,rgba(249,115,22,.18),transparent 60%),linear-gradient(135deg,#0b1120,#141d33 55%,#1e293b);display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;}
+    #net{position:absolute;inset:0;z-index:0;}
+    .header{position:relative;z-index:2;color:#fff;font-family:var(--display);width:88%;max-width:1000px;}
+    .site-title{display:block;line-height:1;color:#fff;font-weight:700;letter-spacing:.01em;font-size:clamp(2.3rem,9vw,5.8rem);}
+    .site-description{display:block;line-height:1.25;color:#eaf2ff;margin-top:16px;font-weight:500;font-size:clamp(1rem,3.2vw,1.95rem);}
+    .header-icons{display:flex;justify-content:center;gap:14px;margin:30px 0 6px;}
+    .header-icons a{width:46px;height:46px;border-radius:50%;border:2px solid #fff;display:flex;align-items:center;justify-content:center;color:#fff;transition:var(--t);background:rgba(255,255,255,.05);}
+    .header-icons a:hover{background:#fff;color:var(--accent);transform:translateY(-3px);}
+    .header-icons svg{width:21px;height:21px;}
+    .header-links{margin-top:18px;display:flex;gap:24px;justify-content:center;flex-wrap:wrap;}
+    .header-links .link{color:#fff;font-weight:600;font-size:1.02rem;position:relative;padding-bottom:3px;opacity:.92;transition:var(--t);}
+    .header-links .link::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:#fff;transition:var(--t);}
+    .header-links .link:hover{opacity:1;}
+    .header-links .link:hover::after{width:100%;}
+    .down{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);z-index:2;color:#fff;animation:bob 1.6s ease-in-out infinite;}
+    .down svg{width:30px;height:30px;}
+    @keyframes bob{0%,100%{transform:translate(-50%,0);}50%{transform:translate(-50%,9px);}}
+
+    /* SECTION */
+    .section{width:90%;max-width:980px;margin:0 auto;padding:86px 0 0;}
+    .section-head{text-align:center;margin-bottom:42px;}
+    .section-head h1{font-size:clamp(1.7rem,5vw,2.5rem);font-weight:700;}
+    .section-head .rule{width:64px;height:4px;background:linear-gradient(90deg,var(--accent),var(--accent-2));border-radius:4px;margin:14px auto 0;}
+    .section-head .sub{margin-top:14px;color:var(--body);font-size:1.04rem;max-width:640px;margin-left:auto;margin-right:auto;}
+
+    /* ABOUT */
+    .about-intro{text-align:center;max-width:780px;margin:0 auto;}
+    .avatar{width:138px;height:138px;border-radius:50%;margin:0 auto 22px;display:flex;align-items:center;justify-content:center;font-family:var(--display);font-weight:700;font-size:2.7rem;color:#fff;background:linear-gradient(135deg,var(--accent),var(--accent-2));box-shadow:0 14px 34px rgba(43,50,178,.32);letter-spacing:.02em;}
+    .about-intro p{font-size:1.08rem;color:var(--body);}
+    .about-intro p strong{color:var(--head);font-weight:700;}
+    .about-intro .open{display:inline-flex;align-items:center;gap:9px;margin-top:22px;padding:8px 18px;border-radius:999px;background:var(--soft);border:1px solid var(--line);font-weight:700;color:var(--accent);font-size:.92rem;}
+    .about-intro .open .dot{width:9px;height:9px;border-radius:50%;background:#22c55e;animation:pulse 2s infinite;}
+    @keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(34,197,94,.5);}50%{box-shadow:0 0 0 7px rgba(34,197,94,0);}}
+
+    /* TECH CARDS */
+    .user{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;}
+    .tech{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px 18px;text-align:center;transition:var(--t);box-shadow:0 6px 20px rgba(0,0,0,.05);}
+    .tech:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(0,0,0,.13);border-color:#33405c;}
+    .tech h2{font-family:var(--display);font-size:1.0rem;font-weight:600;color:var(--head);margin-bottom:16px;}
+    .tech .icons{font-size:40px;line-height:1.1;display:flex;flex-wrap:wrap;justify-content:center;gap:12px 16px;min-height:50px;align-items:center;}
+    .tech .icons i{transition:var(--t);}
+    .tech:hover .icons i{transform:scale(1.08);}
+    .tech p{font-size:.85rem;color:var(--body);margin-top:16px;line-height:1.55;}
+
+    /* EXPERIENCE */
+    .xp{display:grid;gap:22px;}
+    .job{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:14px;padding:26px 28px;transition:var(--t);box-shadow:0 6px 20px rgba(0,0,0,.05);}
+    .job:hover{transform:translateX(4px);box-shadow:0 14px 30px rgba(0,0,0,.12);}
+    .job-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:3px;}
+    .job-role{font-family:var(--display);font-size:1.18rem;font-weight:600;color:var(--head);}
+    .job-co{color:var(--accent);}
+    .job-meta{font-size:.86rem;color:var(--body);font-weight:700;white-space:nowrap;}
+    .job-loc{font-size:.82rem;color:#8b91a6;margin-bottom:15px;}
+    .job ul{list-style:none;display:grid;gap:10px;}
+    .job li{position:relative;padding-left:22px;font-size:.95rem;color:var(--body);line-height:1.55;}
+    .job li::before{content:"";position:absolute;left:2px;top:9px;width:7px;height:7px;border-radius:2px;background:var(--accent);transform:rotate(45deg);}
+    .job li b{color:var(--accent-deep);font-weight:800;}
+
+    /* PROJECTS */
+    .proj{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:14px;padding:28px 30px;margin:22px 0;transition:var(--t);box-shadow:0 6px 20px rgba(0,0,0,.05);}
+    .proj:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(0,0,0,.13);border-color:#33405c;border-left-color:var(--accent);}
+    .proj h3{font-family:var(--display);font-size:1.3rem;font-weight:600;color:var(--head);margin-bottom:12px;}
+    .proj p{font-size:.95rem;color:var(--body);line-height:1.6;margin-bottom:16px;}
+    .tech-tags{display:flex;flex-wrap:wrap;gap:8px;}
+    .ttag{font-size:.74rem;font-weight:700;color:var(--accent);padding:5px 11px;border-radius:999px;background:var(--soft);border:1px solid var(--line);}
+
+    /* EDUCATION + CERTS */
+    .grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px;}
+    .ed{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 26px;display:flex;gap:18px;align-items:center;transition:var(--t);box-shadow:0 6px 20px rgba(0,0,0,.05);}
+    .ed:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(0,0,0,.12);border-color:#33405c;}
+    .ed .ic{width:50px;height:50px;flex:0 0 auto;border-radius:13px;background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#fff;display:flex;align-items:center;justify-content:center;}
+    .ed .ic svg{width:25px;height:25px;}
+    .ed .deg{font-family:var(--display);font-weight:600;color:var(--head);font-size:1.04rem;}
+    .ed .sch{font-size:.92rem;color:var(--body);margin-top:4px;}
+    .ed .when{font-size:.82rem;color:var(--accent);font-weight:700;margin-top:6px;}
+
+    /* FOOTER */
+    .footer{margin-top:90px;background:linear-gradient(135deg,#0f172a,#1e293b);border-top:3px solid var(--accent);color:#fff;text-align:center;padding:36px 20px;}
+    .footer .fic{display:flex;gap:14px;justify-content:center;margin-bottom:14px;}
+    .footer .fic a{width:40px;height:40px;border-radius:50%;border:1.5px solid rgba(255,255,255,.6);display:flex;align-items:center;justify-content:center;color:#fff;transition:var(--t);}
+    .footer .fic a:hover{background:#fff;color:var(--accent);}
+    .footer .fic svg{width:18px;height:18px;}
+    .footer p{font-size:.86rem;color:#eaf2ff;}
+    .footer .contact{font-size:.82rem;color:#cfe0ff;margin-top:6px;}
+
+    .reveal{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease;}
+    .reveal.in{opacity:1;transform:none;}
+
+    @media (max-width:880px){ .user{grid-template-columns:repeat(2,1fr);} .grid2{grid-template-columns:1fr;} }
+    @media (max-width:680px){ .user{grid-template-columns:1fr 1fr;} .job-head{gap:5px;} }
+    @media (max-width:430px){ .user{grid-template-columns:1fr;} }
+    @media (prefers-reduced-motion:reduce){
+      *{scroll-behavior:auto !important;}
+      .reveal{opacity:1 !important;transform:none !important;transition:none !important;}
+      .down,.about-intro .open .dot{animation:none;}
+    }
+    a:focus-visible{outline:3px solid #fff;outline-offset:3px;border-radius:6px;}
+    .section a:focus-visible{outline-color:var(--accent);}
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <section id="hero">
+    <canvas id="net" aria-hidden="true"></canvas>
+    <div class="header">
+      <h1>
+        <span class="site-title">SATHWIK THAMMI</span>
+        <span class="site-description">DevOps Engineer • Cloud • Kubernetes • CI/CD</span>
+      </h1>
+      <div class="header-icons">
+        <a href="https://www.linkedin.com/in/sathwik-thammi/" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 110-4.13 2.06 2.06 0 010 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+        </a>
+        <a href="mailto:sathwikthammi06@gmail.com" aria-label="Email">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M1.5 8.67v8.58a3 3 0 003 3h15a3 3 0 003-3V8.67l-8.93 5.49a3 3 0 01-3.14 0L1.5 8.67z"/><path d="M22.5 6.91V6.75a3 3 0 00-3-3h-15a3 3 0 00-3 3v.16l9.71 5.98a1.5 1.5 0 001.58 0L22.5 6.91z"/></svg>
+        </a>
+        <a href="tel:+19892493371" aria-label="Phone">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-3 2a14 14 0 006 6l2-3 5 2v4a2 2 0 01-2 2A17 17 0 013 6a2 2 0 012-2z"/></svg>
+        </a>
+      </div>
+      <nav class="header-links">
+        <a class="link" href="#about">About</a>
+        <a class="link" href="#skills">Skills</a>
+        <a class="link" href="#experience">Experience</a>
+        <a class="link" href="#projects">Projects</a>
+        <a class="link" href="#education">Education</a>
+      </nav>
+    </div>
+    <a class="down" href="#about" aria-label="Scroll to content"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></a>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="section-head reveal"><h1>My Story</h1><div class="rule"></div></div>
+    <div class="about-intro reveal">
+     <!-- <div class="avatar">ST</div> -->
+      <p>I'm a <strong>DevOps Engineer</strong> with 4+ years designing, automating, and optimizing cloud infrastructure, CI/CD pipelines, Infrastructure as Code, containerized applications, and <strong>Kubernetes</strong> environments across healthcare and enterprise domains. I work across <strong>AWS, Azure, and GCP</strong> with Docker, Terraform, Jenkins, GitHub Actions, and Ansible — focused on cloud automation, release engineering, DevSecOps, and observability for scalable, secure, highly available production systems.</p>
+      <span class="open"><span class="dot"></span> Open to DevOps roles · USA — open to relocate</span>
+    </div>
+
+    <div class="user" id="skills" style="margin-top:54px">
+      <div class="tech reveal">
+        <h2>Languages &amp; Scripting</h2>
+        <div class="icons">
+          <i class="devicon-python-plain colored" title="Python"></i>
+          <i class="devicon-bash-plain colored" title="Bash"></i>
+          <i class="devicon-powershell-plain colored" title="PowerShell"></i>
+          <i class="devicon-linux-plain colored" title="Linux"></i>
+        </div>
+        <p>Python, Bash, Shell, and PowerShell for automation across Linux and Windows.</p>
+      </div>
+      <div class="tech reveal">
+        <h2>Cloud Platforms</h2>
+        <div class="icons">
+          <i class="devicon-amazonwebservices-plain-wordmark colored" title="AWS"></i>
+          <i class="devicon-azure-plain colored" title="Azure"></i>
+          <i class="devicon-googlecloud-plain colored" title="GCP"></i>
+        </div>
+        <p>AWS, Azure, and GCP — networking, IAM, and highly available architectures.</p>
+      </div>
+      <div class="tech reveal">
+        <h2>Containers &amp; Orchestration</h2>
+        <div class="icons">
+          <i class="devicon-docker-plain colored" title="Docker"></i>
+          <i class="devicon-kubernetes-plain colored" title="Kubernetes"></i>
+          <i class="devicon-helm-original colored" title="Helm"></i>
+          <i class="devicon-argocd-plain colored" title="Argo CD"></i>
+        </div>
+        <p>Docker, Kubernetes (EKS/AKS), Helm, Argo CD, and OpenShift for GitOps delivery.</p>
+      </div>
+      <div class="tech reveal">
+        <h2>IaC, CI/CD &amp; Monitoring</h2>
+        <div class="icons">
+          <i class="devicon-terraform-plain colored" title="Terraform"></i>
+          <i class="devicon-ansible-plain colored" title="Ansible"></i>
+          <i class="devicon-jenkins-plain colored" title="Jenkins"></i>
+          <i class="devicon-grafana-plain colored" title="Grafana"></i>
+        </div>
+        <p>Terraform, Ansible, Jenkins, Prometheus, Grafana, Datadog, and DevSecOps tooling.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section" id="experience">
+    <div class="section-head reveal"><h1>Experience</h1><div class="rule"></div><p class="sub">Cloud automation, CI/CD, and Kubernetes across healthcare and enterprise.</p></div>
+    <div class="xp">
+      <div class="job reveal">
+        <div class="job-head">
+          <div class="job-role">DevOps Engineer <span class="job-co">/ Elevance Health</span></div>
+          <div class="job-meta">Jan 2025 — Present</div>
+        </div>
+        <div class="job-loc">USA</div>
+        <ul>
+          <li>Designed and maintained end-to-end CI/CD pipelines with Jenkins, GitHub Actions, Maven, and Gradle, enabling reliable releases and automated deployment workflows.</li>
+          <li>Provisioned and managed scalable AWS infrastructure with Terraform and CloudFormation, reducing manual provisioning effort <b>70%</b>.</li>
+          <li>Containerized enterprise applications with Docker and orchestrated deployments with Kubernetes and Helm for seamless, scalable release management.</li>
+          <li>Automated configuration management across <b>1,200+</b> Linux servers using Ansible, Bash, and YAML for consistent, standardized infrastructure.</li>
+          <li>Implemented centralized monitoring with Prometheus, Grafana, Datadog, and CloudWatch, improving infrastructure availability <b>45%</b> via proactive alerting.</li>
+          <li>Integrated SonarQube, Trivy, Snyk, and HashiCorp Vault into DevSecOps pipelines, and supported an enterprise Kubernetes platform running <b>15,000+</b> containerized workloads.</li>
+        </ul>
+      </div>
+      <div class="job reveal">
+        <div class="job-head">
+          <div class="job-role">DevOps Engineer <span class="job-co">/ IBM</span></div>
+          <div class="job-meta">Feb 2021 — Oct 2023</div>
+        </div>
+        <div class="job-loc">India</div>
+        <ul>
+          <li>Developed and maintained enterprise CI/CD pipelines with Azure DevOps, GitLab CI/CD, Jenkins, Maven, and Gradle to streamline software delivery.</li>
+          <li>Built reusable Infrastructure as Code templates with Terraform and Ansible for standardized cloud resources across Microsoft Azure environments.</li>
+          <li>Deployed and managed containerized microservices with Docker, Kubernetes, and Helm for consistent production deployments.</li>
+          <li>Automated operational tasks across <b>500+</b> Linux and Windows servers using Python, PowerShell, and Shell scripting.</li>
+          <li>Implemented logging and performance monitoring with Azure Monitor, ELK Stack, Splunk, Prometheus, and Grafana, reducing incident resolution time <b>50%</b>.</li>
+          <li>Drove GitOps practices, release automation, and SRE processes with Git, GitHub, GitLab, and Bitbucket, improving deployment success rates.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="section-head reveal"><h1>Featured Projects</h1><div class="rule"></div><p class="sub">GitOps automation and cloud governance at scale.</p></div>
+
+    <div class="proj reveal">
+      <h3>Enterprise Kubernetes Platform Automation</h3>
+      <p>Developed a GitOps-based Kubernetes deployment platform using Helm and Argo CD to automate application deployments across development, staging, and production environments. Reduced deployment time by approximately 60% through automated release validation, centralized configuration management, and policy enforcement.</p>
+      <div class="tech-tags"><span class="ttag">Kubernetes</span><span class="ttag">Helm</span><span class="ttag">Argo CD</span><span class="ttag">GitOps</span><span class="ttag">CI/CD</span></div>
+    </div>
+
+    <div class="proj reveal">
+      <h3>Cloud Infrastructure Governance Framework</h3>
+      <p>Built reusable Terraform modules and cloud governance policies for standardized infrastructure provisioning across Google Cloud Platform. Improved infrastructure consistency by automating compliance validation and reducing manual provisioning effort by approximately 50%.</p>
+      <div class="tech-tags"><span class="ttag">Terraform</span><span class="ttag">GCP</span><span class="ttag">IaC</span><span class="ttag">Governance</span><span class="ttag">Compliance</span></div>
+    </div>
+  </section>
+
+  <!-- EDUCATION + CERTS -->
+  <section class="section" id="education">
+    <div class="section-head reveal"><h1>Education &amp; Certifications</h1><div class="rule"></div></div>
+    <div class="grid2">
+      <div class="ed reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1 2.7 2.5 6 2.5s6-1.5 6-2.5v-5"/></svg></div>
+        <div>
+          <div class="deg">M.S. Computer Science</div>
+          <div class="sch">Central Michigan University, USA</div>
+          <div class="when">Dec 2023 — Dec 2025</div>
+        </div>
+      </div>
+      <div class="ed reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3l7 3v5c0 4.4-3 8.5-7 10-4-1.5-7-5.6-7-10V6l7-3z"/><path d="M9.5 12l2 2 3.5-4"/></svg></div>
+        <div>
+          <div class="deg">Certified Kubernetes Administrator</div>
+          <div class="sch">CNCF</div>
+          <div class="when">Certification</div>
+        </div>
+      </div>
+      <div class="ed reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3l7 3v5c0 4.4-3 8.5-7 10-4-1.5-7-5.6-7-10V6l7-3z"/><path d="M9.5 12l2 2 3.5-4"/></svg></div>
+        <div>
+          <div class="deg">AWS Certified DevOps Engineer</div>
+          <div class="sch">Amazon Web Services</div>
+          <div class="when">Certification</div>
+        </div>
+      </div>
+      <div class="ed reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3l7 3v5c0 4.4-3 8.5-7 10-4-1.5-7-5.6-7-10V6l7-3z"/><path d="M9.5 12l2 2 3.5-4"/></svg></div>
+        <div>
+          <div class="deg">Google Associate Cloud Engineer</div>
+          <div class="sch">Google Cloud</div>
+          <div class="when">Certification</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="fic">
+      <a href="https://www.linkedin.com/in/sathwik-thammi/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 110-4.13 2.06 2.06 0 010 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
+      <a href="mailto:sathwikthammi06@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M1.5 8.67v8.58a3 3 0 003 3h15a3 3 0 003-3V8.67l-8.93 5.49a3 3 0 01-3.14 0L1.5 8.67z"/><path d="M22.5 6.91V6.75a3 3 0 00-3-3h-15a3 3 0 00-3 3v.16l9.71 5.98a1.5 1.5 0 001.58 0L22.5 6.91z"/></svg></a>
+    </div>
+    <p>© <span id="yr"></span> Sathwik Thammi — DevOps Engineer</p>
+    <p class="contact">USA · +1 (989) 249-3371 · sathwikthammi06@gmail.com</p>
+  </footer>
+
+  <script>
+    document.getElementById('yr').textContent = new Date().getFullYear();
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, {threshold:.12, rootMargin:'0px 0px -40px 0px'});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+
+    (function(){
+      var canvas=document.getElementById('net'); if(!canvas) return;
+      var ctx=canvas.getContext('2d'); var w,h,dpr,parts=[],raf=null,running=false;
+      var COLOR='251,146,60', LINK=140;
+      function size(){dpr=Math.min(window.devicePixelRatio||1,2);var r=canvas.parentElement.getBoundingClientRect();w=r.width;h=r.height;canvas.width=w*dpr;canvas.height=h*dpr;canvas.style.width=w+'px';canvas.style.height=h+'px';ctx.setTransform(dpr,0,0,dpr,0,0);}
+      function make(){var count=Math.min(Math.floor(w*h/11000),100);parts=[];for(var i=0;i<count;i++){parts.push({x:Math.random()*w,y:Math.random()*h,vx:(Math.random()-.5)*.34,vy:(Math.random()-.5)*.34,r:Math.random()*1.7+0.8});}}
+      function frame(move){ctx.clearRect(0,0,w,h);var i,j,a,b,dx,dy,d;if(move){for(i=0;i<parts.length;i++){a=parts[i];a.x+=a.vx;a.y+=a.vy;if(a.x<0||a.x>w)a.vx*=-1;if(a.y<0||a.y>h)a.vy*=-1;}}for(i=0;i<parts.length;i++){for(j=i+1;j<parts.length;j++){a=parts[i];b=parts[j];dx=a.x-b.x;dy=a.y-b.y;d=Math.sqrt(dx*dx+dy*dy);if(d<LINK){ctx.strokeStyle='rgba('+COLOR+','+(0.16*(1-d/LINK))+')';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke();}}}for(i=0;i<parts.length;i++){a=parts[i];ctx.fillStyle='rgba('+COLOR+',.75)';ctx.beginPath();ctx.arc(a.x,a.y,a.r,0,Math.PI*2);ctx.fill();}}
+      function loop(){frame(true);raf=requestAnimationFrame(loop);}
+      function start(){if(running)return;running=true;loop();}
+      function stop(){running=false;if(raf)cancelAnimationFrame(raf);raf=null;}
+      function build(){size();make();if(reduce){frame(false);}else{stop();start();}}
+      build();
+      var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(function(){stop();build();},200);});
+      if(!reduce){new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){start();}else{stop();}});},{threshold:0}).observe(canvas.parentElement);document.addEventListener('visibilitychange',function(){if(document.hidden){stop();}else{start();}});}
+    })();
+  </script>
+</body>
+</html>
